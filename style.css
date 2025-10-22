@@ -1,0 +1,47 @@
+/* Colours and fonts */
+
+body{
+	background: rgb(230, 230, 230);
+	color: rgb(50, 50, 50);
+	 font-family: "Lora", serif;
+}
+a:hover {
+	color: greenyellow;
+}
+
+img{
+	border: 4px solid rgb(50,50,50);
+	padding: 5px;
+	border-radius: 50%;
+	width: 300px;
+	margin: 40px auto;
+}
+
+@media (max-width: 500px)
+	.container: {;
+		width: 400px
+	}
+
+
+.section-intro, .section-light, .section-dark {
+    padding: 60px 20px; 
+    margin-bottom: 20px; 
+    width: 800px;
+    margin: 40px auto;
+}
+
+
+.section-light {
+    background-color: white; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+    width: 800px;
+    margin: 40px auto;
+}
+
+
+.section-dark {
+    background-color: rgb(245, 245, 245); 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 800px;
+    margin: 40px auto;
+}
